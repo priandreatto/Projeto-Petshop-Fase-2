@@ -43,7 +43,7 @@ body {
 
 /* Carrossel de Destaques (Bootstrap) */
 .carousel-item img {
-    height: 380px;
+    height: 450px;
     object-fit: cover;
     filter: brightness(0.72);
 }
