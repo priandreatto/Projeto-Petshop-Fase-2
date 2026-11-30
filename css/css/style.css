@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Estilos Personalizados - Petshop Fucinhos Felizes (Fase 2)
+   Complementa o Bootstrap 5 com identidade visual, acessibilidade e ajustes
+   ========================================================================== */
+
+:root {
+    --cor-primaria: #2b7a78;
+    --cor-secundaria: #3aafa9;
+    --cor-fundo: #f8f9fa;
+    --cor-texto: #212529;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Barra de Acessibilidade no topo */
+.barra-acessibilidade {
+    background-color: #17252a;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+/* Cabeçalho e Navegação */
+.navbar-petshop {
+    background-color: var(--cor-primaria);
+}
+
+.navbar-petshop .navbar-brand,
+.navbar-petshop .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.navbar-petshop .nav-link:hover,
+.navbar-petshop .nav-link.active {
+    text-decoration: underline;
+    color: #def2f1 !important;
+}
+
+/* Carrossel de Destaques (Bootstrap) */
+.carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    filter: brightness(0.72);
+}
+
+.carousel-caption {
+    background: rgba(23, 37, 42, 0.72);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+}
+
+/* Cards de Produtos e Serviços */
+.card-produto img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-produto,
+.card-servico {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-produto:hover,
+.card-servico:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.preco-destaque {
+    color: var(--cor-primaria);
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+/* Estilização dos Fieldsets no Formulário */
+fieldset.grupo-formulario {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+fieldset.grupo-formulario legend {
+    font-weight: 700;
+    color: var(--cor-primaria);
+    font-size: 1.2rem;
+    width: auto;
+    padding: 0 0.5rem;
+}
+
+/* Rodapé */
+footer.rodape-petshop {
+    background-color: #17252a;
+    color: #def2f1;
+}
+
+footer.rodape-petshop a {
+    color: #3aafa9;
+}
+
+/* ==========================================================================
+   Modo Alto Contraste (Recurso de Acessibilidade para Baixa Visão)
+   ========================================================================== */
+body.alto-contraste {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+}
+
+body.alto-contraste .navbar-petshop,
+body.alto-contraste .card,
+body.alto-contraste fieldset.grupo-formulario,
+body.alto-contraste .alert,
+body.alto-contraste footer.rodape-petshop {
+    background-color: #000000 !important;
+    color: #ffff00 !important;
+    border: 2px solid #ffff00 !important;
+}
+
+body.alto-contraste a,
+body.alto-contraste .preco-destaque,
+body.alto-contraste legend,
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3,
+body.alto-contraste h4,
+body.alto-contraste p,
+body.alto-contraste label,
+body.alto-contraste span,
+body.alto-contraste li {
+    color: #ffff00 !important;
+}
+
+body.alto-contraste input,
+body.alto-contraste select,
+body.alto-contraste textarea {
+    background-color: #111111 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffff00 !important;
+}
