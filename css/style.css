@@ -45,6 +45,7 @@ body {
 .carousel-item img {
     height: 450px;
     object-fit: cover;
+    object-position: center 30%;
     filter: brightness(0.72);
 }
 
